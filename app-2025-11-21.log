@@ -1,0 +1,186 @@
+11-21 09:47:57.612 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763632751000 currentTime： 1763689677611 keepTime： 56926611
+11-21 09:47:57.614 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763459829000 currentTime： 1763689677611 keepTime： 229848611
+11-21 09:47:57.615 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763536513000 currentTime： 1763689677611 keepTime： 153164611
+11-21 09:47:57.641 INFO [main] SimKey-Pivot-PhoneUtils 当前不是鸿蒙手机
+11-21 09:47:57.644 INFO [main] SimKey-Pivot-PhoneUtils 非华为VoLTE定制机
+11-21 09:47:57.712 DEBUG [main] CrashHandler 
+11-21 14:17:32.003 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763632751000 currentTime： 1763705852003 keepTime： 73101003
+11-21 14:17:32.005 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763459829000 currentTime： 1763705852003 keepTime： 246023003
+11-21 14:17:32.006 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763689679000 currentTime： 1763705852003 keepTime： 16173003
+11-21 14:17:32.009 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763536513000 currentTime： 1763705852003 keepTime： 169339003
+11-21 14:17:32.013 INFO [main] SimKey-Pivot-PhoneUtils 当前不是鸿蒙手机
+11-21 14:17:32.013 INFO [main] SimKey-Pivot-PhoneUtils 非华为VoLTE定制机
+11-21 14:17:33.961 DEBUG [main] CrashHandler 
+11-21 14:24:43.797 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763632751000 currentTime： 1763706283797 keepTime： 73532797
+11-21 14:24:43.799 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763459829000 currentTime： 1763706283797 keepTime： 246454797
+11-21 14:24:43.800 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763705853000 currentTime： 1763706283797 keepTime： 430797
+11-21 14:24:43.800 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763536513000 currentTime： 1763706283797 keepTime： 169770797
+11-21 14:24:43.814 INFO [main] SimKey-Pivot-PhoneUtils 当前不是鸿蒙手机
+11-21 14:24:43.815 INFO [main] SimKey-Pivot-PhoneUtils 非华为VoLTE定制机
+11-21 14:24:43.959 DEBUG [main] CrashHandler 
+11-21 14:40:21.956 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763632751000 currentTime： 1763707221955 keepTime： 74470955
+11-21 14:40:21.959 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763459829000 currentTime： 1763707221955 keepTime： 247392955
+11-21 14:40:21.959 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763706285000 currentTime： 1763707221955 keepTime： 936955
+11-21 14:40:21.960 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763536513000 currentTime： 1763707221955 keepTime： 170708955
+11-21 14:40:21.965 INFO [main] SimKey-Pivot-PhoneUtils 当前不是鸿蒙手机
+11-21 14:40:21.966 INFO [main] SimKey-Pivot-PhoneUtils 非华为VoLTE定制机
+11-21 14:40:22.033 DEBUG [main] CrashHandler 
+11-21 15:18:49.774 INFO [main] SimKey-Pivot-PhoneUtils 当前不是鸿蒙手机
+11-21 15:18:49.775 INFO [main] SimKey-Pivot-PhoneUtils 非华为VoLTE定制机
+11-21 15:18:49.788 DEBUG [pool-2-ctq-im-log3] LogIm-Inner lastModified： 1763632751000 currentTime： 1763709529786 keepTime： 76778786
+11-21 15:18:49.789 DEBUG [pool-2-ctq-im-log3] LogIm-Inner lastModified： 1763459829000 currentTime： 1763709529786 keepTime： 249700786
+11-21 15:18:49.790 DEBUG [pool-2-ctq-im-log3] LogIm-Inner lastModified： 1763707223000 currentTime： 1763709529786 keepTime： 2306786
+11-21 15:18:49.791 DEBUG [pool-2-ctq-im-log3] LogIm-Inner lastModified： 1763536513000 currentTime： 1763709529786 keepTime： 173016786
+11-21 15:18:49.904 DEBUG [main] CrashHandler 
+11-21 15:58:31.964 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763632751000 currentTime： 1763711911964 keepTime： 79160964
+11-21 15:58:31.966 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763709531000 currentTime： 1763711911964 keepTime： 2380964
+11-21 15:58:31.972 INFO [main] SimKey-Pivot-PhoneUtils 当前不是鸿蒙手机
+11-21 15:58:31.973 INFO [main] SimKey-Pivot-PhoneUtils 非华为VoLTE定制机
+11-21 15:58:32.038 DEBUG [main] CrashHandler 
+11-21 16:05:09.234 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763632751000 currentTime： 1763712309233 keepTime： 79558233
+11-21 16:05:09.235 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763711913000 currentTime： 1763712309233 keepTime： 396233
+11-21 16:05:09.243 INFO [main] SimKey-Pivot-PhoneUtils 当前不是鸿蒙手机
+11-21 16:05:09.245 INFO [main] SimKey-Pivot-PhoneUtils 非华为VoLTE定制机
+11-21 16:05:09.387 DEBUG [main] CrashHandler 
+11-21 16:14:36.159 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763632751000 currentTime： 1763712876159 keepTime： 80125159
+11-21 16:14:36.161 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763712311000 currentTime： 1763712876159 keepTime： 565159
+11-21 16:14:36.167 INFO [main] SimKey-Pivot-PhoneUtils 当前不是鸿蒙手机
+11-21 16:14:36.167 INFO [main] SimKey-Pivot-PhoneUtils 非华为VoLTE定制机
+11-21 16:14:36.232 DEBUG [main] CrashHandler 
+11-21 16:19:17.851 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763632751000 currentTime： 1763713157850 keepTime： 80406850
+11-21 16:19:17.852 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763712878000 currentTime： 1763713157850 keepTime： 279850
+11-21 16:19:17.858 INFO [main] SimKey-Pivot-PhoneUtils 当前不是鸿蒙手机
+11-21 16:19:17.858 INFO [main] SimKey-Pivot-PhoneUtils 非华为VoLTE定制机
+11-21 16:19:17.927 DEBUG [main] CrashHandler 
+11-21 16:35:42.457 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763632751000 currentTime： 1763714142456 keepTime： 81391456
+11-21 16:35:42.460 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763713159000 currentTime： 1763714142456 keepTime： 983456
+11-21 16:35:42.464 INFO [main] SimKey-Pivot-PhoneUtils 当前不是鸿蒙手机
+11-21 16:35:42.465 INFO [main] SimKey-Pivot-PhoneUtils 非华为VoLTE定制机
+11-21 16:35:42.581 DEBUG [main] CrashHandler 
+11-21 16:36:03.791 ERROR [main] CTQ-APP CrashHandler:uncaughtException
+java.lang.RuntimeException: Canvas: trying to use a recycled bitmap android.graphics.Bitmap@6ec1333
+	at android.graphics.BaseCanvas.throwIfCannotDraw(BaseCanvas.java:92)
+	at android.graphics.RecordingCanvas.throwIfCannotDraw(RecordingCanvas.java:280)
+	at android.graphics.BaseRecordingCanvas.drawBitmap(BaseRecordingCanvas.java:151)
+	at android.graphics.drawable.BitmapDrawable.draw(BitmapDrawable.java:562)
+	at android.graphics.drawable.DrawableContainer.draw(DrawableContainer.java:87)
+	at android.widget.ImageView.onDraw(ImageView.java:1419)
+	at android.view.View.draw(View.java:21688)
+	at android.view.View.updateDisplayListIfDirty(View.java:20526)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.ViewGroup.dispatchDraw(ViewGroup.java:4213)
+	at android.view.View.updateDisplayListIfDirty(View.java:20517)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.ViewGroup.dispatchDraw(ViewGroup.java:4213)
+	at androidx.constraintlayout.widget.ConstraintLayout.dispatchDraw(ConstraintLayout.java:5)
+	at android.view.View.updateDisplayListIfDirty(View.java:20517)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.ViewGroup.dispatchDraw(ViewGroup.java:4213)
+	at android.view.View.updateDisplayListIfDirty(View.java:20517)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.ViewGroup.dispatchDraw(ViewGroup.java:4213)
+	at android.view.View.updateDisplayListIfDirty(View.java:20517)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.ViewGroup.dispatchDraw(ViewGroup.java:4213)
+	at android.view.View.updateDisplayListIfDirty(View.java:20517)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.ViewGroup.dispatchDraw(ViewGroup.java:4213)
+	at android.view.View.draw(View.java:21691)
+	at android.view.View.updateDisplayListIfDirty(View.java:20526)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.ViewGroup.dispatchDraw(ViewGroup.java:4213)
+	at android.view.View.updateDisplayListIfDirty(View.java:20517)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.ViewGroup.dispatchDraw(ViewGroup.java:4213)
+	at android.view.View.updateDisplayListIfDirty(View.java:20517)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.ViewGroup.dispatchDraw(ViewGroup.java:4213)
+	at android.view.View.updateDisplayListIfDirty(View.java:20517)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.ViewGroup.dispatchDraw(ViewGroup.java:4213)
+	at android.view.View.updateDisplayListIfDirty(View.java:20517)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.ViewGroup.dispatchDraw(ViewGroup.java:4213)
+	at android.view.View.draw(View.java:21691)
+	at com.android.internal.policy.DecorView.draw(DecorView.java:936)
+	at android.view.View.updateDisplayListIfDirty(View.java:20526)
+	at android.view.ThreadedRenderer.updateViewTreeDisplayList(ThreadedRenderer.java:599)
+	at android.view.ThreadedRenderer.updateRootDisplayList(ThreadedRenderer.java:605)
+	at android.view.ThreadedRenderer.draw(ThreadedRenderer.java:692)
+	at android.view.ViewRootImpl.draw(ViewRootImpl.java:3854)
+	at android.view.ViewRootImpl.performDraw(ViewRootImpl.java:3656)
+	at android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:2969)
+	at android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:1891)
+	at android.view.ViewRootImpl$TraversalRunnable.run(ViewRootImpl.java:7974)
+	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1035)
+	at android.view.Choreographer.doCallbacks(Choreographer.java:854)
+	at android.view.Choreographer.doFrame(Choreographer.java:784)
+	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1020)
+	at android.os.Handler.handleCallback(Handler.java:883)
+	at android.os.Handler.dispatchMessage(Handler.java:100)
+	at android.os.Looper.loop(Looper.java:230)
+	at android.app.ActivityThread.main(ActivityThread.java:7987)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:526)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1034)
+
+11-21 16:40:35.572 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763632751000 currentTime： 1763714435571 keepTime： 81684571
+11-21 16:40:35.573 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763714163000 currentTime： 1763714435571 keepTime： 272571
+11-21 16:40:35.586 INFO [main] SimKey-Pivot-PhoneUtils 当前不是鸿蒙手机
+11-21 16:40:35.587 INFO [main] SimKey-Pivot-PhoneUtils 非华为VoLTE定制机
+11-21 16:40:35.729 DEBUG [main] CrashHandler  Last Crash 11-21 16:36:03 java.lang.RuntimeException: Canvas: trying to use a recycled bitmap android.graphics.Bitmap@6ec1333
+	at android.graphics.BaseCanvas.throwIfCannotDraw(BaseCanvas.java:92)
+	at android.graphics.RecordingCanvas.throwIfCannotDraw(RecordingCanvas.java:280)
+	at android.graphics.BaseRecordingCanvas.drawBitmap(BaseRecordingCanvas.java:151)
+	at android.graphics.drawable.BitmapDrawable.draw(BitmapDrawable.java:562)
+	at android.graphics.drawable.DrawableContainer.draw(DrawableContainer.java:87)
+	at android.widget.ImageView.onDraw(ImageView.java:1419)
+	at android.view.View.draw(View.java:21688)
+	at android.view.View.updateDisplayListIfDirty(View.java:20526)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.ViewGroup.dispatchDraw(ViewGroup.java:4213)
+	at android.view.View.updateDisplayListIfDirty(View.java:20517)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.ViewGroup.dispatchDraw(ViewGroup.java:4213)
+	at androidx.constraintlayout.widget.ConstraintLayout.dispatchDraw(ConstraintLayout.java:5)
+	at android.view.View.updateDisplayListIfDirty(View.java:20517)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.ViewGroup.dispatchDraw(ViewGroup.java:4213)
+	at android.view.View.updateDisplayListIfDirty(View.java:20517)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.ViewGroup.dispatchDraw(ViewGroup.java:4213)
+	at android.view.View.updateDisplayListIfDirty(View.java:20517)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.ViewGroup.dispatchDraw(ViewGroup.java:4213)
+	at android.view.View.updateDisplayListIfDirty(View.java:20517)
+	at android.view.View.draw(View.java:21389)
+	at android.view.ViewGroup.drawChild(ViewGroup.java:4458)
+	at android.view.V
+11-21 17:09:30.567 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763632751000 currentTime： 1763716170565 keepTime： 83419565
+11-21 17:09:30.570 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763714435000 currentTime： 1763716170565 keepTime： 1735565
+11-21 17:09:30.577 INFO [main] SimKey-Pivot-PhoneUtils 当前不是鸿蒙手机
+11-21 17:09:30.578 INFO [main] SimKey-Pivot-PhoneUtils 非华为VoLTE定制机
+11-21 17:09:32.926 DEBUG [main] CrashHandler 
+11-21 17:09:36.797 INFO [main] SimKey-Pivot-PhoneUtils 当前不是鸿蒙手机
+11-21 17:09:36.798 INFO [main] SimKey-Pivot-PhoneUtils 非华为VoLTE定制机
+11-21 17:09:39.310 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763632751000 currentTime： 1763716179308 keepTime： 83428308
+11-21 17:09:39.313 DEBUG [pool-2-ctq-im-log1] LogIm-Inner lastModified： 1763716178000 currentTime： 1763716179308 keepTime： 1308
+11-21 17:09:39.315 INFO [main] SimKey-Pivot-PhoneUtils 当前不是鸿蒙手机
+11-21 17:09:39.316 INFO [main] SimKey-Pivot-PhoneUtils 非华为VoLTE定制机
+11-21 17:09:39.678 DEBUG [main] CrashHandler 
